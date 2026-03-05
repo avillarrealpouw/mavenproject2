@@ -16,5 +16,6 @@ public class Mavenproject2 {
         String s2 = s1.mystring;
         System.out.println("s2 = "+ s2);
         System.out.println("initial commit");
+        System.out.println("alternative 1");
     }
 }
