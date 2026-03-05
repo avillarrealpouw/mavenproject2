@@ -17,5 +17,6 @@ public class Mavenproject2 {
         System.out.println("s2 = "+ s2);
         System.out.println("initial commit");
         System.out.println("master no alternative 1");
+        System.out.println("alternative 1");
     }
 }
